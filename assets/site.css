@@ -154,6 +154,8 @@ h1 { font-size: clamp(48px, 6vw, 78px); line-height: 1.03; margin: 0 0 23px; fon
 .contact-section .eyebrow { color: var(--lime); }
 .contact-section h2 { margin: 0 0 12px; font-size: clamp(42px, 6vw, 69px); line-height: 1.03; font-weight: 600; }
 .contact-section p:not(.eyebrow) { max-width: 430px; color: #aab4aa; font-size: 12px; line-height: 1.7; margin-bottom: 20px; }
+.contact-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 18px; }
+.contact-actions .text-link { color: #c3d0c1; }
 .contact-section .button-primary { background: var(--lime); color: var(--lime-dark); }
 .contact-section .button-primary:hover { background: #d4ff8c; }
 .site-footer { min-height: 76px; display: flex; align-items: center; justify-content: space-between; color: #879288; font: 8px var(--mono); letter-spacing: .08em; border-top: 1px solid rgba(226,237,221,.06); }
