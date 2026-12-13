@@ -1,58 +1,58 @@
 const projects = [
   {
     number: "02", name: "Lightweight Small Object Detection", short: "YOLOv8-P2 · Adaptive SRM",
-    description: "Explores feature-guidance and fusion variants for small-object detection, with experiment orchestration and a workstation-to-Jetson inference prototype.",
+    description: "Tests YOLOv8 feature-fusion variants and includes experiment scripts and a Jetson inference prototype.",
     categories: ["vision", "research"], tags: ["YOLOv8", "Small objects", "Edge inference"],
-    metric: "10 experiment cases · 3 seeds", caveat: "The documented split is crop-level random; validate across source images before making generalization claims.",
+    metric: "10 experiment cases · 3 seeds", caveat: "Random crop split; assess generalization with source-level splits.",
     repo: "https://github.com/NguyenDE180300/Lightweight-small-obj-detection"
   },
   {
     number: "03", name: "VietMed AI Health Platform", short: "RAG · Chest X-ray · OCR",
-    description: "A Vietnamese health-assistant prototype combining retrieval workflows, a chest X-ray API with Grad-CAM, and medication OCR that returns reminder suggestions for user confirmation.",
+    description: "Vietnamese health assistant with RAG, a chest X-ray API with Grad-CAM, and medicine OCR for reminder suggestions.",
     categories: ["applied", "health"], tags: ["Vietnamese RAG", "DenseNet-121", "PaddleOCR"],
     metric: "3 connected AI workflows", caveat: "Research prototype; model thresholds and health outputs require appropriate validation.",
     repo: "https://github.com/NguyenDE180300/VietMed-AI-Health-Platform"
   },
   {
     number: "04", name: "Vietnam Financial News–Market Pipeline", short: "Kafka · Spark · Azure Data Lake",
-    description: "Collects Vietnamese financial news, extracts VN30 tickers, validates market data, and builds point-in-time news–market event windows.",
+    description: "Ingests Vietnamese financial news and VN30 data, then builds validated point-in-time event windows.",
     categories: ["systems", "applied"], tags: ["Bronze / Silver / Gold", "Ticker NER", "Event study"],
-    metric: "44K+ Gold rows documented", caveat: "A data and analysis pipeline; it does not claim to predict stock direction or prove news caused a price move.",
+    metric: "44K+ Gold rows documented", caveat: "The pipeline does not establish market predictability or causation.",
     repo: "https://github.com/NguyenDE180300/Vietnam-financial-news-market-pipeline"
   },
   {
     number: "05", name: "Video Human Tracking & Re-Identification", short: "YOLO11n · Multi-tracker benchmark",
-    description: "Compares ByteTrack, BoT-SORT, BoT-SORT with ReID, DeepSORT, and StrongSORT, with offline RTS and FIR box-smoothing experiments.",
+    description: "Benchmarks ByteTrack, BoT-SORT with and without ReID, DeepSORT, and StrongSORT with RTS/FIR smoothing.",
     categories: ["vision", "research"], tags: ["MOT", "ReID", "RTS / FIR"],
-    metric: "5 tracker variants", caveat: "Reported metrics are local sanity checks on one MOT17 training sequence, not official MOTChallenge scores.",
+    metric: "5 tracker variants", caveat: "Metrics use one MOT17 training sequence; they are not official benchmark scores.",
     repo: "https://github.com/NguyenDE180300/Video-Human-Tracking-and-Re-Identification-System"
   },
   {
     number: "06", name: "Text2Sign", short: "Vietnamese text → sign animation",
-    description: "An experimental pipeline linking Vietnamese tokenization, SMPLer-X pose data, AMASS conversion, X-Bot retargeting, and a browser animation viewer.",
+    description: "Links Vietnamese text processing to pose conversion, retargeting, and browser-based sign animation.",
     categories: ["multimodal", "applied"], tags: ["NLP", "3D pose", "Blender"],
-    metric: "Text-to-animation workflow", caveat: "The components are not yet a single turnkey end-to-end application; model weights and data remain external.",
+    metric: "Text-to-animation workflow", caveat: "Model weights and datasets are external; there is no end-to-end setup yet.",
     repo: "https://github.com/NguyenDE180300/Text2Sign"
   },
   {
     number: "07", name: "Road Crack Segmentation", short: "DeepCrack · Swin-UNet · LM-Net",
-    description: "Notebook experiments comparing pixel-level road-crack segmentation architectures, attention/fusion strategies, and segmentation losses.",
+    description: "Compares road-crack segmentation models, attention and feature fusion, and loss functions in notebooks.",
     categories: ["vision", "research"], tags: ["Semantic segmentation", "Transformers", "Loss ablations"],
-    metric: "6+ model families explored", caveat: "Research notebooks use external data and varied settings; results are not yet a unified benchmark.",
+    metric: "6+ model families", caveat: "Uses external datasets and varied settings; results are not a unified benchmark.",
     repo: "https://github.com/NguyenDE180300/Road-Crack-Segmentation"
   },
   {
     number: "08", name: "Bee Swarming Audio Classification", short: "MFCC · Acoustic ML",
-    description: "Classifies audio segments as swarming or non-swarming and includes a reproducible baseline comparison on the available MFCC feature tables.",
+    description: "Classifies bee-audio segments using MFCC features and compares seven baseline models.",
     categories: ["research", "applied"], tags: ["Audio classification", "MFCC", "Scikit-learn"],
-    metric: "2 MFCC datasets · 7 baselines", caveat: "The labels support segment classification, not forecasting swarm onset; source audio is not included.",
+    metric: "2 MFCC datasets · 7 baselines", caveat: "Classifies segments; does not predict swarm onset. Audio files are not included.",
     repo: "https://github.com/NguyenDE180300/Predictive-Analysis-of-Bee-Swarming-Behavior-Using-Machine-Learning"
   },
   {
     number: "09", name: "Plant Leaf Disease Classification", short: "CNNs · Vision Transformers · Handcrafted features",
-    description: "Research notebooks spanning handcrafted descriptors, CNN deep features, end-to-end CNNs, ViT, Swin Transformer, and leaf segmentation experiments.",
+    description: "Compares handcrafted features, CNNs, ViT, Swin Transformer, and leaf segmentation across notebooks.",
     categories: ["vision", "research"], tags: ["18 classes", "Transfer learning", "Segmentation"],
-    metric: "Classical ML → CNN / ViT", caveat: "The full dataset and model checkpoints are absent; archived PDF and CSV results need reconciliation.",
+    metric: "Classical ML · CNN · ViT", caveat: "Dataset and checkpoints are missing; PDF and CSV results need reconciliation.",
     repo: "https://github.com/NguyenDE180300/Research-on-AI-Applications-for-Plant-Leaf-Disease-Detection-and-Classification"
   }
 ];
