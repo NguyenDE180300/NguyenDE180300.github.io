@@ -32,8 +32,11 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .main-nav { display: flex; gap: 34px; color: #d0d7cf; font-size: 15px; }
 .main-nav a, .nav-contact, .text-link, .doi-link, .work-footer a, .site-footer a { transition: color .2s ease; }
 .main-nav a:hover, .nav-contact:hover, .text-link:hover, .doi-link:hover, .work-footer a:hover, .site-footer a:hover { color: var(--lime); }
+.nav-actions { display: flex; align-items: center; gap: 16px; }
 .nav-contact { font: 13px var(--mono); letter-spacing: .03em; }
 .nav-contact span { color: var(--lime); margin-left: 4px; }
+.nav-surprise { padding: 9px 12px; border: 1px solid rgba(196,242,109,.42); border-radius: 4px; color: var(--lime); font: 12px var(--mono); white-space: nowrap; transition: background .2s, color .2s, border-color .2s; }
+.nav-surprise:hover { background: var(--lime); border-color: var(--lime); color: var(--lime-dark); }
 
 .hero { position: relative; min-height: 550px; display: grid; grid-template-columns: 1.04fr .96fr; align-items: center; gap: 54px; padding-top: 62px; padding-bottom: 82px; }
 .hero-copy { position: relative; z-index: 2; padding-top: 10px; }
@@ -208,6 +211,8 @@ h1 { font-size: clamp(48px, 6vw, 78px); line-height: 1.03; margin: 0 0 23px; fon
   .shell { width: min(100% - 36px, 480px); }
   .site-header { width: 100%; height: 65px; padding-inline: 18px; }
   .main-nav { display: none; }
+  .nav-actions { gap: 11px; }
+  .nav-surprise { padding: 8px 9px; font-size: 11px; }
   .hero { display: flex; flex-direction: column; align-items: stretch; padding-top: 54px; padding-bottom: 65px; gap: 29px; }
   .hero-copy { padding: 0; }
   .eyebrow { font-size: 9px; }
