@@ -171,6 +171,8 @@ h1 { font-size: clamp(48px, 6vw, 78px); line-height: 1.03; margin: 0 0 23px; fon
 .prizes-section .section-heading h2 { font-size: clamp(30px, 4vw, 45px); }
 .prize-item { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 20px; padding: 23px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .prize-copy h3 { margin: 0 0 7px; color: var(--ink); font: 600 21px/1.4 var(--display); }
+.prize-copy h3 a span { color: var(--lime); font-size: .7em; }
+.prize-copy h3 a:hover { color: var(--lime); }
 .prize-copy p { margin: 0 0 8px; color: #d0d9d0; font-size: 15px; }
 .prize-copy p a { color: #cce7a8; text-decoration: underline; text-decoration-color: rgba(196,242,109,.55); text-underline-offset: 3px; }
 .prize-copy p a span, .prize-paper span { color: var(--lime); }
