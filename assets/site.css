@@ -174,6 +174,7 @@ h1 { font-size: clamp(48px, 6vw, 78px); line-height: 1.03; margin: 0 0 23px; fon
 .prize-copy h3 a span { color: var(--lime); font-size: .7em; }
 .prize-copy h3 a:hover { color: var(--lime); }
 .prize-copy p { margin: 0 0 8px; color: #d0d9d0; font-size: 15px; }
+.prize-copy p.prize-proof { margin: 10px 0 0; font-size: 13px; }
 .prize-copy p a { color: #cce7a8; text-decoration: underline; text-decoration-color: rgba(196,242,109,.55); text-underline-offset: 3px; }
 .prize-copy p a span, .prize-paper span { color: var(--lime); }
 .prize-paper { color: #c0cac0; font-size: 14px; line-height: 1.6; }
