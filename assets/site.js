@@ -67,7 +67,7 @@ let activeFilter = "all";
 function makeCard(project) {
   const tags = project.tags.map(tag => `<span>${tag}</span>`).join("");
   return `<article class="project-card" data-categories="${project.categories.join(" ")}">
-    <div class="card-visual visual-${project.kind}"><span class="visual-mark">${project.mark}</span><span class="visual-label">${project.short}</span><span class="visual-index">${project.number}</span><div class="visual-lines"></div><div class="visual-orb"></div></div>
+    <div class="card-visual"><span class="visual-index">PROJECT ${project.number}</span><span class="visual-mark">${project.mark}</span><span class="visual-label">${project.short}</span></div>
     <div class="card-content"><div class="card-kicker"><span>${project.number} / PROJECT</span><span class="card-arrow" aria-hidden="true">↗</span></div>
       <h3><a href="${project.repo}" target="_blank" rel="noreferrer">${project.name}</a></h3>
       <p class="card-subtitle">${project.short}</p><p class="card-description">${project.description}</p>
