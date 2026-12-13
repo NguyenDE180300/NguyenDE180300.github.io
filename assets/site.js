@@ -7,11 +7,11 @@ const projects = [
     repo: "https://github.com/NguyenDE180300/Lightweight-small-obj-detection"
   },
   {
-    number: "03", name: "VietMed AI Health Platform", short: "RAG · Chest X-ray · OCR",
+    number: "03", name: "LungHeroes AI Health Platform", short: "RAG · Chest X-ray · OCR",
     description: "Vietnamese health assistant with RAG, a chest X-ray API with Grad-CAM, and medicine OCR for reminder suggestions.",
     categories: ["applied", "health"], tags: ["Vietnamese RAG", "DenseNet-121", "PaddleOCR"],
     metric: "3 connected AI workflows", caveat: "Research prototype; model thresholds and health outputs require appropriate validation.",
-    repo: "https://github.com/NguyenDE180300/VietMed-AI-Health-Platform"
+    repo: "https://github.com/NguyenDE180300/LungHeroes-AI-Health-Platform"
   },
   {
     number: "04", name: "Vietnam Financial News–Market Pipeline", short: "Kafka · Spark · Azure Data Lake",
