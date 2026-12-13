@@ -139,8 +139,7 @@ h1 { font-size: clamp(48px, 6vw, 78px); line-height: 1.03; margin: 0 0 23px; fon
 .approach-list p { color: #a1aca2; font-size: 11px; line-height: 1.75; max-width: 490px; margin: 0; }
 
 .about-section { display: grid; grid-template-columns: 120px 1fr 190px; align-items: center; gap: 40px; padding-top: 92px; padding-bottom: 96px; }
-.about-mark { color: rgba(196,242,109,.2); font: 800 112px/.9 var(--display); letter-spacing: -.12em; }
-.about-mark span { color: var(--lime); }
+.profile-avatar { display: block; width: 112px; height: 112px; object-fit: cover; border-radius: 50%; border: 1px solid rgba(196,242,109,.58); }
 .about-copy { max-width: 570px; }
 .about-copy .eyebrow { margin-bottom: 11px; }
 .about-copy h2 { font-size: clamp(29px, 3.4vw, 43px); margin-bottom: 14px; }
@@ -148,6 +147,13 @@ h1 { font-size: clamp(48px, 6vw, 78px); line-height: 1.03; margin: 0 0 23px; fon
 .about-side { display: flex; flex-direction: column; gap: 9px; padding-left: 21px; border-left: 1px solid var(--line); }
 .about-side span { color: #879388; font: 8px var(--mono); letter-spacing: .12em; margin-top: 8px; }
 .about-side strong { font: 500 11px/1.7 var(--sans); color: #d5ded4; }
+
+.publications-section { padding: 75px 0 82px; background: #0d130f; border-top: 1px solid var(--line); }
+.publications-section .section-heading { align-items: end; margin-bottom: 24px; }
+.publications-section .section-heading h2 { font-size: clamp(30px, 4vw, 45px); }
+.publication-placeholder { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.publication-placeholder > span { color: var(--lime); font: 8px var(--mono); letter-spacing: .12em; }
+.publication-placeholder p { margin: 0; color: #aab4aa; font-size: 11px; }
 
 .contact-section { position: relative; overflow: hidden; background: #101712; color: var(--ink); padding: 76px 0 84px; border-top: 1px solid var(--line); }
 .contact-inner { position: relative; z-index: 1; }
@@ -170,7 +176,7 @@ h1 { font-size: clamp(48px, 6vw, 78px); line-height: 1.03; margin: 0 0 23px; fon
   .project-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .approach-layout { gap: 40px; }
   .about-section { grid-template-columns: 80px 1fr 155px; gap: 24px; }
-  .about-mark { font-size: 82px; }
+  .profile-avatar { width: 80px; height: 80px; }
 }
 @media (max-width: 640px) {
   html { scroll-padding-top: 70px; }
@@ -208,10 +214,13 @@ h1 { font-size: clamp(48px, 6vw, 78px); line-height: 1.03; margin: 0 0 23px; fon
   .approach-section { padding: 65px 0; }
   .approach-layout { grid-template-columns: 1fr; gap: 28px; }
   .about-section { grid-template-columns: 50px 1fr; gap: 17px; padding-top: 63px; padding-bottom: 67px; }
-  .about-mark { font-size: 59px; align-self: start; padding-top: 9px; }
+  .profile-avatar { width: 50px; height: 50px; align-self: start; }
   .about-copy h2 { font-size: 31px; }
   .about-side { grid-column: 2; flex-direction: row; flex-wrap: wrap; gap: 7px 13px; padding: 14px 0 0; border-left: 0; border-top: 1px solid var(--line); }
   .about-side span { width: 100%; margin: 4px 0 0; }
+  .publications-section { padding: 62px 0; }
+  .publications-section .section-heading h2 { font-size: 31px; }
+  .publication-placeholder { align-items: flex-start; flex-direction: column; gap: 8px; }
   .contact-section { padding: 62px 0; }
   .contact-section h2 { font-size: 47px; }
   .site-footer { min-height: 75px; gap: 10px; flex-wrap: wrap; font-size: 7px; }
