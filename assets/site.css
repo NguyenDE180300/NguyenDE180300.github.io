@@ -161,6 +161,8 @@ h1 { font-size: clamp(48px, 6vw, 78px); line-height: 1.03; margin: 0 0 23px; fon
 .publication-copy p { margin: 0 0 8px; color: #d0d9d0; font-size: 15px; }
 .publication-copy p span { color: var(--lime); }
 .publication-copy a { color: #cce7a8; font: 13px/1.6 var(--mono); overflow-wrap: anywhere; }
+.publication-copy p a.conference-link { font: inherit; text-decoration: underline; text-decoration-color: rgba(196,242,109,.55); text-underline-offset: 3px; }
+.publication-copy p a.conference-link span { color: var(--lime); font-size: .8em; }
 .publication-copy a:hover { color: var(--lime); }
 .publication-copy a span { margin-left: 5px; color: var(--lime); }
 .publication-status { padding: 6px 9px; border: 1px solid rgba(196,242,109,.3); color: var(--lime); font: 11px var(--mono); letter-spacing: .06em; white-space: nowrap; }
